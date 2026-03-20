@@ -178,7 +178,7 @@ namespace QuanLyVanPhongPham.Forms
             {
                 MessageBox.Show("Vui lòng chọn một sản phẩm để xóa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
-        }
+        }         
 
         private void btnXuatExcel_Click(object sender, EventArgs e)
         {

@@ -181,6 +181,7 @@
             btnNhapKho.Text = "Quản lý nhập kho";
             btnNhapKho.TextAlign = ContentAlignment.MiddleLeft;
             btnNhapKho.UseVisualStyleBackColor = true;
+            btnNhapKho.Click += btnNhapKho_Click;
             // 
             // btnHoaDon
             // 

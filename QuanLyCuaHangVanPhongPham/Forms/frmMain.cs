@@ -87,6 +87,15 @@ namespace QuanLyVanPhongPham.Forms
             pnlMain.Controls.Clear();
             pnlMain.Controls.Add(uc);
         }
+
+        private void btnNhapKho_Click(object sender, EventArgs e)
+        {
+            ucNhapKho uc = new ucNhapKho();
+            uc.Dock = DockStyle.Fill;
+            pnlMain.Controls.Clear();
+            pnlMain.Controls.Add(uc);
+
+        }
     }
-    
+
 }
